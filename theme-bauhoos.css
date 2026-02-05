@@ -371,6 +371,15 @@ h4.file-header, .file-header.ui.top.attached.header {
 
 /* === CODE — text colors for dark bg === */
 
+/* CodeMirror editor — use light text on dark bg */
+.cm-editor,
+.cm-editor .cm-content,
+.cm-editor .cm-line,
+.ͼo {
+  color: var(--color-console-fg) !important;
+  background-color: var(--color-code-bg) !important;
+}
+
 pre, code { color: #e0e0e0; }
 .markup :not(pre) > code, .markdown :not(pre) > code { color: #0d0b1e; }
 
