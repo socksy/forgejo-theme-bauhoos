@@ -36,6 +36,23 @@ Import the module and enable it:
 | `enable` | `false` | Enable the Bauhoos theme |
 | `setAsDefault` | `true` | Set Bauhoos as the default theme for new users and anonymous visitors |
 | `customImages` | `true` | Install custom favicon, logo, and noise texture SVGs |
+| `favicon` | `null` | Path to a custom favicon SVG (overrides bundled) |
+| `logo` | `null` | Path to a custom logo SVG (overrides bundled) |
+| `noise` | `null` | Path to a custom noise texture SVG (overrides bundled) |
+
+### Custom branding
+
+The bundled logo and favicon are copyrighted. To use your own:
+
+```nix
+{
+  services.forgejo-theme-bauhoos = {
+    enable = true;
+    favicon = ./my-favicon.svg;
+    logo = ./my-logo.svg;
+  };
+}
+```
 
 ## Manual installation
 
